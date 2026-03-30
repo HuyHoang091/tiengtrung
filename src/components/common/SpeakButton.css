@@ -1,0 +1,21 @@
+.speak-btn {
+  border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.05);
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+.speak-btn:hover {
+  background: rgba(124,58,237,0.15);
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: scale(1.1);
+}
+.speak-btn:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,38 @@
+.sp-page { animation: fadeIn 0.4s ease; }
+.sp-card { padding: 24px 28px; border-radius: 16px; }
+.sp-question { text-align: center; margin-bottom: 20px; }
+.sp-meaning {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+.sp-record {
+  text-align: center;
+  margin-bottom: 16px;
+}
+.sp-record-btn {
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 14px;
+  border: 1.5px solid var(--accent);
+  background: rgba(124,58,237,0.1);
+  color: var(--accent);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.sp-record-btn:hover {
+  background: rgba(124,58,237,0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(124,58,237,0.25);
+}
+.sp-record-btn.listening {
+  border-color: var(--danger);
+  background: rgba(239,68,68,0.12);
+  color: var(--danger);
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+  0%,100% { box-shadow: 0 0 0 0 rgba(239,68,68,0.3); }
+  50% { box-shadow: 0 0 0 10px rgba(239,68,68,0); }
+}
