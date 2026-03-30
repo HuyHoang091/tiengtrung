@@ -1,0 +1,29 @@
+.rv-page { animation: fadeIn .4s ease; }
+.rv-progress-bar { height: 4px; background: rgba(255,255,255,.06); border-radius: 2px; margin-bottom: 32px; overflow: hidden; }
+.rv-progress-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: 2px; transition: width .4s ease; }
+
+.rv-card-area { perspective: 1000px; cursor: pointer; margin: 0 auto 32px; max-width: 420px; height: 320px; }
+.rv-card { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform .5s ease; }
+.rv-card.flipped { transform: rotateY(180deg); }
+.rv-front, .rv-back { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; backface-visibility: hidden; padding: 32px; text-align: center; }
+.rv-back { transform: rotateY(180deg); }
+.rv-hanzi { font-size: 72px; font-weight: 700; margin-bottom: 16px; }
+.rv-hint { color: var(--text-muted); font-size: 14px; }
+.rv-hanzi-sm { font-size: 40px; font-weight: 700; margin-bottom: 8px; }
+.rv-pinyin { font-size: 22px; color: var(--accent); margin-bottom: 8px; }
+.rv-meaning { font-size: 18px; color: var(--text-secondary); margin-bottom: 16px; }
+
+.rv-buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.rv-btn { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 22px; border-radius: 12px; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.03); cursor: pointer; color: var(--text-primary); font-size: 15px; transition: all .2s; min-width: 90px; }
+.rv-btn:hover { transform: translateY(-2px); }
+.rv-btn.again { border-color: #ef4444; } .rv-btn.again:hover { background: rgba(239,68,68,.15); }
+.rv-btn.hard { border-color: #f59e0b; } .rv-btn.hard:hover { background: rgba(245,158,11,.15); }
+.rv-btn.good { border-color: #10b981; } .rv-btn.good:hover { background: rgba(16,185,129,.15); }
+.rv-btn.easy { border-color: #3b82f6; } .rv-btn.easy:hover { background: rgba(59,130,246,.15); }
+.rv-btn-label { font-weight: 600; }
+.rv-btn-interval { font-size: 12px; color: var(--text-muted); }
+
+.rv-empty, .rv-complete { padding: 60px 32px; text-align: center; max-width: 500px; margin: 0 auto; }
+.rv-empty-icon, .rv-complete-icon { font-size: 64px; margin-bottom: 16px; }
+.rv-empty h2, .rv-complete h2 { font-size: 24px; margin-bottom: 8px; }
+.rv-complete-stat { font-size: 20px; color: var(--accent); margin-top: 12px; font-weight: 600; }

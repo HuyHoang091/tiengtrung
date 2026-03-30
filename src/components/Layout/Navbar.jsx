@@ -1,33 +1,35 @@
 import { NavLink } from 'react-router-dom';
 import './Navbar.css';
 
+const links = [
+  { to: '/', label: 'Dashboard', icon: '📊', end: true },
+  { to: '/review', label: 'Ôn Tập', icon: '📝' },
+  { to: '/pinyin-practice', label: 'Gõ Pinyin', icon: '⌨️' },
+  { to: '/reading', label: 'Đọc Hiểu', icon: '📖' },
+  { to: '/listening', label: 'Luyện Nghe', icon: '🎧' },
+  { to: '/speaking', label: 'Luyện Nói', icon: '🎤' },
+  { to: '/writing', label: 'Luyện Viết', icon: '✍️' },
+  { to: '/flashcard', label: 'Flashcard', icon: '🃏' },
+  { to: '/matching', label: 'Ghép Đôi', icon: '🧩' },
+  { to: '/pinyin-learn', label: 'Học Pinyin', icon: '🔤' },
+  { to: '/search', label: 'Tra Từ', icon: '🔍' },
+];
+
 export default function Navbar() {
   return (
     <nav className="navbar">
       <div className="navbar-inner">
-        <div className="navbar-brand">
+        <NavLink to="/" className="navbar-brand">
           <span className="brand-icon">中</span>
           <span className="brand-text">Học Tiếng Trung</span>
-        </div>
+        </NavLink>
         <div className="navbar-links">
-          <NavLink to="/" end className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-            <span className="nav-icon">📊</span> Dashboard
-          </NavLink>
-          <NavLink to="/pinyin-practice" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-            <span className="nav-icon">⌨️</span> Gõ Pinyin
-          </NavLink>
-          <NavLink to="/reading" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-            <span className="nav-icon">📖</span> Đọc Hiểu
-          </NavLink>
-          <NavLink to="/speaking" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-            <span className="nav-icon">🎤</span> Luyện Nói
-          </NavLink>
-          <NavLink to="/flashcard" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-            <span className="nav-icon">🃏</span> Flashcard
-          </NavLink>
-          <NavLink to="/pinyin-learn" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-            <span className="nav-icon">🔤</span> Học Pinyin
-          </NavLink>
+          {links.map(l => (
+            <NavLink key={l.to} to={l.to} end={l.end} className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
+              <span className="nav-icon">{l.icon}</span>
+              <span className="nav-label">{l.label}</span>
+            </NavLink>
+          ))}
         </div>
       </div>
     </nav>

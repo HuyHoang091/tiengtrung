@@ -1,0 +1,25 @@
+.mg-page { animation: fadeIn .4s ease; }
+.mg-stats { display: flex; gap: 16px; align-items: center; font-size: 15px; color: var(--text-secondary); }
+.mg-reset { padding: 6px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,.1); background: rgba(255,255,255,.04); color: var(--text-primary); cursor: pointer; font-size: 13px; font-family: inherit; }
+.mg-reset:hover { background: rgba(255,255,255,.08); }
+
+.mg-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 600px; margin: 0 auto; }
+.mg-card { perspective: 800px; cursor: pointer; aspect-ratio: 1; }
+.mg-card-inner { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform .4s ease; }
+.mg-card.flipped .mg-card-inner { transform: rotateY(180deg); }
+.mg-card.matched .mg-card-inner { transform: rotateY(180deg); }
+.mg-card.matched { opacity: .6; pointer-events: none; }
+
+.mg-card-front, .mg-card-back { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; backface-visibility: hidden; border-radius: 12px; font-size: 24px; font-weight: 600; padding: 8px; text-align: center; }
+.mg-card-front { background: linear-gradient(135deg, rgba(124,58,237,.15), rgba(59,130,246,.1)); color: var(--text-muted); cursor: pointer; }
+.mg-card-front:hover { background: linear-gradient(135deg, rgba(124,58,237,.25), rgba(59,130,246,.18)); }
+.mg-card-back { transform: rotateY(180deg); }
+.mg-card-back.hanzi { font-size: 32px; background: rgba(124,58,237,.1); border-color: rgba(124,58,237,.3); }
+.mg-card-back.meaning { font-size: 14px; background: rgba(59,130,246,.1); border-color: rgba(59,130,246,.3); line-height: 1.3; }
+
+.mg-complete { text-align: center; padding: 60px 32px; max-width: 400px; margin: 0 auto; }
+.mg-complete-icon { font-size: 64px; margin-bottom: 12px; }
+.mg-complete h2 { font-size: 24px; margin-bottom: 8px; }
+.mg-complete p { color: var(--text-secondary); margin-bottom: 20px; }
+
+@media (max-width: 480px) { .mg-grid { grid-template-columns: repeat(3, 1fr); } }

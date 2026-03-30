@@ -1,0 +1,111 @@
+{
+  "progress": [
+    {
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "meaning": "Yêu; thương; yêu quý",
+      "level": "HSK 1",
+      "easeFactor": 2.5,
+      "interval": 15,
+      "repetitions": 3,
+      "nextReview": "2026-04-14",
+      "lastReview": "2026-03-30",
+      "correctCount": 3,
+      "wrongCount": 0,
+      "id": 1
+    },
+    {
+      "hanzi": "常",
+      "pinyin": "cháng",
+      "meaning": "Thường; thường xuyên",
+      "level": "HSK 1",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "repetitions": 1,
+      "nextReview": "2026-03-31",
+      "lastReview": "2026-03-30",
+      "correctCount": 1,
+      "wrongCount": 0,
+      "id": 2
+    },
+    {
+      "hanzi": "飞",
+      "pinyin": "fēi",
+      "meaning": "Bay",
+      "level": "HSK 1",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "repetitions": 1,
+      "nextReview": "2026-03-31",
+      "lastReview": "2026-03-30",
+      "correctCount": 1,
+      "wrongCount": 0,
+      "id": 3
+    },
+    {
+      "hanzi": "东边",
+      "pinyin": "dōngbian",
+      "meaning": "Phía đông, hướng đông",
+      "level": "HSK 1",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "repetitions": 1,
+      "nextReview": "2026-03-31",
+      "lastReview": "2026-03-30",
+      "correctCount": 1,
+      "wrongCount": 0,
+      "id": 4
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "meaning": "Ai",
+      "level": "HSK 1",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "repetitions": 1,
+      "nextReview": "2026-03-31",
+      "lastReview": "2026-03-30",
+      "correctCount": 1,
+      "wrongCount": 0,
+      "id": 5
+    },
+    {
+      "hanzi": "里边",
+      "pinyin": "lǐbian",
+      "meaning": "Bên trong",
+      "level": "HSK 1",
+      "easeFactor": 2.5,
+      "interval": 1,
+      "repetitions": 1,
+      "nextReview": "2026-03-31",
+      "lastReview": "2026-03-30",
+      "correctCount": 1,
+      "wrongCount": 0,
+      "id": 6
+    }
+  ],
+  "sessions": [
+    {
+      "wordsStudied": 7,
+      "wordsCorrect": 7,
+      "date": "2026-03-30",
+      "id": 1
+    },
+    {
+      "wordsStudied": 2,
+      "wordsCorrect": 2,
+      "date": "2026-03-30",
+      "id": 2
+    }
+  ],
+  "settings": [
+    {
+      "id": 1,
+      "dailyGoal": 20,
+      "currentStreak": 1,
+      "longestStreak": 1,
+      "lastStudyDate": "2026-03-30"
+    }
+  ]
+}
